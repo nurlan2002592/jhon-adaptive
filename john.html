@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./css/style.css" />
-    <link rel="stylesheet" href="./css/">
+    <link rel="stylesheet" href="./css/media.css" />
     <link
       href="https://fonts.googleapis.com/css?family=Heebo:100,200,300,regular,500,600,700,800,900"
       rel="stylesheet"
@@ -16,9 +16,12 @@
     <header id="header">
       <div class="container">
         <div class="header">
-          <a href="#">Works</a>
-          <a href="#">blog</a>
-          <a href="#">contact</a>
+          <nav>
+            <a href="">Works</a>
+            <a href="">blog</a>
+            <a href="">contact</a>
+          </nav>
+          <span><ion-icon name="reorder-three-outline"></ion-icon></span>
         </div>
       </div>
     </header>
@@ -52,7 +55,7 @@
           </div>
           <div class="post-bottom">
             <div class="post-text">
-              <h2>Making a design system from scratch</h2>          
+              <h2>Making a design system from scratch</h2>
               <p>12 Feb 2020 | Design, Pattern</p>
               <p>
                 Amet minim mollit non deserunt ullamco est sit aliqua dolor do
@@ -78,12 +81,17 @@
     <section id="work">
       <div class="container">
         <div class="work">
-          <p>Featured works</p>
+          <div class="work-topic">
+          <h3>Featured works</h3>
+          </div>
           <div class="work-card">
             <img src="./Новая папка/page1.png" alt="" />
+           
+             
             <div class="work-text">
               <h2>Designing Dashboards</h2>
-              <button>2020</button> <span>Dashboard</span>
+              <work-top><button>2020</button> <span>Dashboard</span></work-top>
+              
               <p>
                 Amet minim mollit non deserunt ullamco est sit aliqua dolor do
                 amet sint. Velit officia consequat duis enim velit mollit.
@@ -91,24 +99,24 @@
               </p>
             </div>
           </div>
-                    <div class="work-card">
-            <img src="./Новая папка/key.png" alt="" />
-            <div class="work-text">
-              <h2>Designing Dashboards</h2>
-              <button>2018</button> <span>Illustration</span>
-              <p>
-                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
-                amet sint. Velit officia consequat duis enim velit mollit.
-                Exercitation veniam consequat sunt nostrud amet.
-              </p>
-            </div>
-          </div>
-                    <div class="work-card">
+          <div class="work-card">
             <img src="./Новая папка/Rectangle 34.png" alt="" />
             <div class="work-text">
               <h2>Designing Dashboards</h2>
-              <button>2018</button> <span>Typography</span> 
-               
+              <work-top><button>2018</button> <span>Dashboard</span></work-top>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint. Velit officia consequat duis enim velit mollit.
+                Exercitation veniam consequat sunt nostrud amet.
+              </p>
+            </div>
+          </div>
+          <div class="work-card">
+            <img src="./Новая папка/key.png" alt="" />  
+            <div class="work-text">
+              <h2>Designing Dashboards</h2>
+              <work-top><button>2018</button> <span>Dashboard</span></work-top>
+
               <p>
                 Amet minim mollit non deserunt ullamco est sit aliqua dolor do
                 amet sint. Velit officia consequat duis enim velit mollit.
@@ -119,29 +127,36 @@
         </div>
       </div>
     </section>
-        </div>
-      </div>
-    </section>
-        </div>
-      </div>
-    </section>
+
     <!--  -->
 
     <footer id="footer">
       <div class="conyainer">
         <div class="footer">
-          <span><a href="#"></a><ion-icon name="logo-facebook"></ion-icon></span> 
-          <span><a href="#"></a><ion-icon name="logo-instagram"></ion-icon></span> 
-          <span><a href="#"></a><ion-icon name="logo-twitter"></ion-icon></span> 
-          <span><a href="#"></a><ion-icon name="logo-linkedin"></ion-icon></span> 
-          </div>
-          <div class="words">
-          <p>Copyright ©2020 All rights reserved </p>
+          <span
+            ><a href="#"></a><ion-icon name="logo-facebook"></ion-icon
+          ></span>
+          <span
+            ><a href="#"></a><ion-icon name="logo-instagram"></ion-icon
+          ></span>
+          <span><a href="#"></a><ion-icon name="logo-twitter"></ion-icon></span>
+          <span
+            ><a href="#"></a><ion-icon name="logo-linkedin"></ion-icon
+          ></span>
+        </div>
+        <div class="words">
+          <p>Copyright ©2020 All rights reserved</p>
         </div>
       </div>
     </footer>
     <!--  -->
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
   </body>
 </html>
